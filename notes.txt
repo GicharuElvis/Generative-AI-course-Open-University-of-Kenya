@@ -1,0 +1,18 @@
+venv
+python3 -m venv {name}
+source env/bin/activate
+
+(env)
+pip3 install jaclang
+
+
+
+
+class >>> obj
+init  >>> has
+:  >>>> {}
+
+
+Nodes: Stateful entities that hold data
+Edges: Typed relationships between nodes
+Walkers: Mobile computation that traverses the graph
